@@ -502,13 +502,14 @@ You should see: with it on, every credit says CC BY, CC BY-SA or CC0 (never NC).
 
 ---
 
-## 5c. Soundboard
+## 5c. Reactions
 
-Clutch comes with an empty soundboard, so bring a few short sounds, a picture or GIF, and a short
+Clutch comes with no reaction pads, so bring a few short sounds, a picture or GIF, and a short
 video (WebM or MP4).
 
 **5c.1 Making pads**
-1. Open the soundboard (top bar, or **Ctrl+K** → "soundboard") → **Edit soundboard**.
+1. Open Reactions (top bar, or **Ctrl+K** → "reactions") → **Edit reactions** (the pencil). The
+   editor opens at the right side and the canvas stays visible.
 2. Add pads three ways: **+**, **Add files…**, and by dropping files on the Clutch window.
 3. Give a picture pad a place (click a spot on the small canvas), a size, a time on screen and
    each **Animation**. Make a second page and move a pad to it.
@@ -518,24 +519,34 @@ You should see: one pad per file, the picture or video frame in the editor where
 and every change undone in order.
 
 **5c.2 Playing them**
-1. Click a sound pad, a picture pad and a pad with both. Press one again while it plays, with
-   each **Pressed while it plays** choice.
+1. Click a sound pad, a picture pad, an MP4 video pad and a pad with both. Press one again
+   while it plays, with each **Pressed while it plays** choice.
 2. Record a minute while playing pads, with headphones on.
 3. Make a pad **Only me** and one **The stream only**, and play both while recording.
 4. Click **Stop all** while several are playing.
 
 You should see: pictures and videos over everything in every scene, smooth animations, and a
-**Soundboard** knob in the mixer. In the recording you hear "the stream" pads but not "Only me";
-in your headphones you hear "Only me" but not "The stream only". Stop all ends everything at once.
+**Reactions** knob in the mixer (**Soundboard** in setups made before 0.13.1). An MP4 shows
+on the canvas (the first press after adding it may say it is still being prepared). In the
+recording you hear "the stream" pads but not "Only me"; in your headphones you hear "Only me"
+but not "The stream only". Stop all ends everything at once.
 
 **5c.3 Hotkeys, deck and sharing**
 1. Give a pad a hotkey and press it while a game has focus.
 2. Go live (or record) and play pads from the Live deck.
-3. **Share…** the soundboard, then **Import…** the file on another PC or into another setup.
+3. **Share…** your reactions, then **Import…** the file on another PC or into another setup.
 4. With two canvases (2.5), untick one under the pad's canvases.
 
 You should see: the hotkey plays the pad, the deck shows your pads, the import brings every page
 with its sounds and pictures, and the visual only shows on the ticked canvas.
+
+**5c.4 Every setup, or just one**
+1. Make a pad in one setup, then open another setup.
+2. In the second setup, make a page and turn on **Only in this setup**. Switch back and forth.
+3. Updating from 0.13.0 with pads in two setups: open Reactions after the update.
+
+You should see: the pad is in both setups; the "only" page shows only in the setup it was made
+in; after updating, the pads of every setup are there, with same-named pages merged.
 
 ---
 
