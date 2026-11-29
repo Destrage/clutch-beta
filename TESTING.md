@@ -75,6 +75,28 @@ You should see: one scene named "Main" at 1080p 30 fps with your screen, your mi
 suppression and desktop audio, and nothing else. With the webcam ticked, it sits in a corner over
 the screen.
 
+**1.3d Guided tour**
+1. Make a new setup (setup menu → **New setup…**) and finish it. Choose **Show me around**.
+2. Go through every step with **Next** and **Back**, then try it with the keyboard only
+   (Tab, Enter, arrow keys).
+3. Start it again from Settings → **About** → **Take the tour**, and close it with **Esc**.
+4. Start it once more and press **Record** (or your record hotkey) halfway through.
+
+You should see: each step highlights the right part of the window with a card next to it that
+fits on screen, the step count matches what's shown, and the tour closes when recording starts.
+Was anything in it unclear, or missing?
+
+**1.3e Import from OBS** (if you use OBS Studio)
+1. Setup menu → **Import from OBS…**. Pick one of your scene collections, and your OBS profile
+   under **Settings**.
+2. Try once with **Import my stream key** ticked, and once without.
+3. Read the report, then look through the new setup's scenes.
+
+You should see: your scenes in the same order, each item in the same place and size, your
+webcam, mic and windows matched, and the report explaining everything that didn't come over.
+Tell us what came over wrong or not at all (a screenshot of the OBS scene next to Clutch's helps).
+Your existing Clutch setups must be unchanged.
+
 **1.4 Upgrade**
 When a new beta comes out, install it over the old one.
 
@@ -92,6 +114,26 @@ You should see: your scenes, settings and stream keys are all still there.
 You should see: a recommendation that makes sense for your PC, a change list that only lists
 real changes, and little to no FPS loss in Gaming or Balanced. If your game stutters while
 recording, a message should offer **Use a lighter profile**.
+
+**1.5c Low-end PC** (especially on older laptops and PCs without an NVIDIA or AMD card)
+1. Settings → **Performance** → choose **Low-end PC**. Read the suggestions under it, tick one,
+   then **Apply**.
+2. Play a game while recording, then while streaming. Note your game's FPS with Clutch closed,
+   with Gaming, and with Low-end PC.
+3. Play the recording back.
+
+You should see: the recording at 720p and 30 fps (from a 60 fps canvas), a preview that updates
+more slowly while recording, and the preview and scenes otherwise unchanged. Tell us your PC
+(processor, memory, graphics) and the three FPS numbers.
+
+**1.5d Graphics card** (PCs with two graphics cards, such as gaming laptops)
+1. Settings → **Performance** → **Graphics card**: read what Automatic chose and why.
+2. Pick the other card, restart Clutch, and record a game for a few minutes. Then go back to
+   **Automatic**.
+3. Open the encoder list on the Recording page.
+
+You should see: the choice applies after the restart, recording works on both cards, and encoder
+names say which card they run on. Tell us your two cards and your game's FPS with each.
 
 **1.5b Upload speed and stream bitrate**
 1. Add a platform (Twitch, YouTube, Kick or Facebook) if you have none yet, then open
@@ -460,6 +502,43 @@ You should see: with it on, every credit says CC BY, CC BY-SA or CC0 (never NC).
 
 ---
 
+## 5c. Soundboard
+
+Clutch comes with an empty soundboard, so bring a few short sounds, a picture or GIF, and a short
+video (WebM or MP4).
+
+**5c.1 Making pads**
+1. Open the soundboard (top bar, or **Ctrl+K** → "soundboard") → **Edit soundboard**.
+2. Add pads three ways: **+**, **Add files…**, and by dropping files on the Clutch window.
+3. Give a picture pad a place (click a spot on the small canvas), a size, a time on screen and
+   each **Animation**. Make a second page and move a pad to it.
+4. Undo a few changes with **Ctrl+Z** or the undo button.
+
+You should see: one pad per file, the picture or video frame in the editor where it will appear,
+and every change undone in order.
+
+**5c.2 Playing them**
+1. Click a sound pad, a picture pad and a pad with both. Press one again while it plays, with
+   each **Pressed while it plays** choice.
+2. Record a minute while playing pads, with headphones on.
+3. Make a pad **Only me** and one **The stream only**, and play both while recording.
+4. Click **Stop all** while several are playing.
+
+You should see: pictures and videos over everything in every scene, smooth animations, and a
+**Soundboard** knob in the mixer. In the recording you hear "the stream" pads but not "Only me";
+in your headphones you hear "Only me" but not "The stream only". Stop all ends everything at once.
+
+**5c.3 Hotkeys, deck and sharing**
+1. Give a pad a hotkey and press it while a game has focus.
+2. Go live (or record) and play pads from the Live deck.
+3. **Share…** the soundboard, then **Import…** the file on another PC or into another setup.
+4. With two canvases (2.5), untick one under the pad's canvases.
+
+You should see: the hotkey plays the pad, the deck shows your pads, the import brings every page
+with its sounds and pictures, and the visual only shows on the ticked canvas.
+
+---
+
 ## 6. Montages
 
 **6.1 Auto-montage**
@@ -711,6 +790,19 @@ long each step of a frame takes.
 1. Settings → **Remote control**: turn it on, note the address and password.
 2. Connect your Stream Deck / Touch Portal / Streamer.bot using its obs-websocket v5 plugin.
 3. Switch scenes, start/stop recording, and run a macro from it.
+4. Add a hotkey button for a soundboard pad ("Soundboard: …").
+
+**12.2 AI assistants** (if you use Claude, Cursor or another assistant with MCP)
+1. Settings → **Remote control** → turn on **AI assistants**, click **Copy connection** and paste
+   it into your assistant's MCP settings (or **Copy as command**, if it only starts programs).
+2. Ask it what's going on in Clutch, to switch scenes, mute your mic, save a clip and play a
+   soundboard pad.
+3. Ask it to go live or stop a recording, then tick **Allow going live and stopping outputs** and
+   ask again.
+
+You should see: **AI assistant connected** in the status bar, sensible answers, every change
+right in Clutch, and going live refused until you allow it. Tell us which assistant you used and
+anything it got wrong.
 
 ---
 
@@ -725,6 +817,10 @@ These are the bugs that matter most, so please keep an eye out all the time:
 - **Text size**: Settings → Appearance → **Text size**. Try **Larger** and look at every page and
   window (deck, mixer, inspector, Settings, Clips, Montage, Automation): no text should be cut off
   or overlap. Is the grey hint text easy to read now?
+- **Interface zoom**: Settings → Appearance → **Interface zoom**, or **Ctrl+Shift+=** and
+  **Ctrl+Shift+-**. Try 150% and 200% (on a 4K screen if you have one), with **Largest** text too,
+  and move the window to another monitor. Nothing should be cut off, and dialogs taller than the
+  window should scroll.
 - **Small windows and scaling**: shrink the window, try 125%/150% display scaling.
 - **Keyboard only**: Tab through the app; can you reach everything?
 - **Performance**: does your game run noticeably worse with Clutch open? Tell us your FPS with
