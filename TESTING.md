@@ -369,9 +369,10 @@ You should see: the knob goes away and comes back with undo, and Desktop audio c
 
 **4.1 Basic recording**
 1. Click **Record**, wait a minute, stop.
-2. Open the recording (Clips view → Show → **Recordings**).
+2. Open the recording (Clips view → **Recordings** tab).
 
-You should see: smooth video, in-sync audio, the correct length.
+You should see: smooth video, in-sync audio, the correct length, and a file named after the
+setup and canvas ("Apex - Main - Clutch 2026-12-05 01-27-07").
 
 **4.2 Long recording**
 Record for 30+ minutes while gaming or browsing.
@@ -385,8 +386,8 @@ With two canvases (2.5), set recording to record every canvas.
 You should see: one file per canvas, named after it.
 
 **4.4 Recordings in the Clips view**
-Play, rename, favorite, show in folder, copy, trim (**Save as new clip** and **Replace**) and
-delete a recording.
+In the **Recordings** tab: play, rename, favorite, tag, show in folder, copy, trim (**Save as new
+clip** and **Replace**) and delete a recording.
 
 **4.5 Lighter on your PC**
 1. Record (or stream) a game for 10+ minutes with an NVIDIA or AMD encoder.
@@ -450,10 +451,21 @@ death and win (Fortnite) or your goals and win (Rocket League).
 **5.4 Managing clips**
 Play, rename, favorite, trim, copy, show in folder and delete clips; filter by game.
 
+**5.4a A bigger clip library**
+1. Give a few clips tags (in their details), then filter by **Tag**.
+2. Ctrl+click several clips, Shift+click a range, Ctrl+A for everything; favorite, add a tag,
+   **Make a montage** and delete with the selection.
+3. Switch between **Grid** and **List**, and move the pointer across a thumbnail in the grid.
+
+You should see: the filter showing only clips with that tag; actions applied to every selected
+clip; the list showing game, tags, length, date and size; the thumbnail following the pointer
+through the clip.
+
 **5.4b Clip player**
 1. Double-click a clip (or a recording) in the Clips view.
 2. Try Space, Left/Right and M. Click a tick on the seek bar.
-3. Trim: set the start and end from the playback position.
+3. Trim: drag the two handles on the trim bar, then set the start and end from the playback
+   position with **Set**.
 
 You should see: the clip plays inside Clutch, smooth and with sound in sync, on your monitoring
 device only (not in a running stream or recording). Clicking a tick jumps just before that
@@ -764,6 +776,15 @@ address and for the deleted webhook. With **@everyone** on, the post pings the c
 3. Press the hotkey while a game is in front.
 
 You should see: the macro runs, and Ctrl+Z in Clutch undoes what it did.
+
+**9.1b Macros in every setup**
+1. With two setups, make a new macro that switches to a scene both setups have (e.g. "BRB").
+2. Open the other setup and run it. Then make one that uses a scene only one setup has.
+3. Turn on **Only in this setup** for a macro and switch setups.
+
+You should see: the macro in both setups, switching to that setup's own BRB scene; the
+one-setup macro showing "Needs scene …" in the other setup; the setup-only macro shown only in
+its setup. Macros you had before 0.14 stay in their setup.
 
 **9.2 Other triggers**
 Try: a window coming to the front (e.g. your game's name), every N seconds, a scene going live,
