@@ -310,6 +310,29 @@ instead of jumping.
 You should see: switching swaps all scenes and sounds; while recording or live, switching is
 blocked with a clear message.
 
+**2.7 Stream templates**
+1. **New setup…** → **Start from a stream template**. Pick a style (Frost, Neon, Arena or
+   Clean), **Both, switching together** and **With my camera**, then **Create setup**.
+2. Switch between Starting Soon, Live, Be Right Back and Ending on both canvases.
+3. In another setup, add a template with the **Templates** tile in the scene strip, this time
+   with **No camera**. Then press Ctrl+Z.
+
+You should see: four scenes on each canvas, laid out for that canvas's shape; the camera, game,
+chat and name plate gliding to their new place, with the template's stinger covering the switch;
+with No camera, the plate, chat and text filling the camera's spot; Ctrl+Z removing the whole
+template at once. Tell us which style you tried and whether anything overlaps or is cut off.
+
+**2.8 Stream variables**
+1. In a template setup, open the **Variables** dock. Change the channel name, topic, game and
+   accent color, then click **Apply**. Press Ctrl+Z, then Ctrl+Shift+Z.
+2. Start the `starting` countdown with `2` (minutes), then with a clock time like `21:00`.
+3. Add a text source with `{game} for {uptime}` in it.
+4. In a source's settings, click a setting's link button and pick a variable, then **Unbind**.
+
+You should see: every scene on every canvas changing at once on Apply, and back with one Ctrl+Z;
+the countdown counting on the page; empty values hidden and long ones fitting; the text source
+following the game; a bound setting showing the variable's value until you unbind it.
+
 ---
 
 ## 3. Sound
@@ -771,7 +794,7 @@ address and for the deleted webhook. With **@everyone** on, the post pings the c
 ## 9. Automation
 
 **9.1 Macro with a hotkey**
-1. Click the lightning button in the top bar.
+1. Open **Automation** in the sidebar (or the lightning button in the top bar).
 2. Create a macro: e.g. "switch to BRB scene" + "mute mic", triggered by a hotkey.
 3. Press the hotkey while a game is in front.
 
@@ -789,6 +812,18 @@ its setup. Macros you had before 0.14 stay in their setup.
 **9.2 Other triggers**
 Try: a window coming to the front (e.g. your game's name), every N seconds, a scene going live,
 recording/stream starting or stopping. Add a **Wait** step and a **Save clip** step.
+
+**9.3 If / Otherwise and Next option**
+1. Make a choice variable `game` with options like Apex and PUBG (Automation → **Variables**).
+2. Make a macro triggered by **Variable changes** on `game`: an **If** `game` is Apex that sets
+   the accent color and switches scene, and **Otherwise** steps that set a different color.
+3. Make a hotkey macro with a **Next option** step on `game`. Press the hotkey a few times.
+4. Make a macro on **Countdown ends** that switches from Starting Soon to Live, and start a short
+   countdown.
+
+You should see: each press moving `game` to the next option and wrapping around; the If macro
+following with the right color and scene; the countdown macro switching scenes when it reaches
+zero. Macros you made before 0.15 still run as they did.
 
 ---
 
@@ -831,6 +866,8 @@ long each step of a frame takes.
    soundboard pad.
 3. Ask it to go live or stop a recording, then tick **Allow going live and stopping outputs** and
    ask again.
+4. Ask it to make a new setup from a stream template with your channel name and topic, to change
+   the game variable, and to write a macro.
 
 You should see: **AI assistant connected** in the status bar, sensible answers, every change
 right in Clutch, and going live refused until you allow it. Tell us which assistant you used and
