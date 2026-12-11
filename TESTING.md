@@ -132,7 +132,8 @@ more slowly while recording, and the preview and scenes otherwise unchanged. Tel
    **Automatic**.
 3. Open the encoder list on the Recording page.
 
-You should see: the choice applies after the restart, recording works on both cards, and encoder
+You should see: the picker keeps the card you picked (before 0.15.5 it went back to Automatic),
+the choice applies after the restart, recording works on both cards, and encoder
 names say which card they run on. Tell us your two cards and your game's FPS with each.
 
 **1.5b Upload speed and stream bitrate**
@@ -649,6 +650,19 @@ You should see: Save closes the window without changing anything on the platform
 shows its own details every time, even when your channel still shows the other game; YouTube
 Studio's waiting broadcast takes the setup's title and description; a hotkey go-live uses the
 setup's details; a renamed setup keeps them.
+
+**7.6b Several sets of details in one setup**
+1. Open **Stream details** (Destinations button next to Go Live). Your saved details show as
+   "Default" in the **Details** list.
+2. Click **Save as new**, name it "Ranked", change the title and click **Save**.
+3. Open Stream details again and switch **Details** between "Default" and "Ranked".
+4. Try **Save as new** with the name "default", then with no name.
+5. Rename "Ranked", restart Clutch, and open Stream details again. Then delete it.
+6. While live: open **Edit details**, pick the other set and click **Save**.
+
+You should see: each set keeps its own title; the taken and empty names are refused; the renamed
+set and your choice are still there after the restart; Delete is greyed out when one set is left;
+while live, the title changes on the platforms without the stream reconnecting.
 
 ---
 
