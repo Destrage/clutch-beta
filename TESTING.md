@@ -750,6 +750,16 @@ You should see: Kick or Twitch goes live; YouTube doesn't, and a message says "Y
 You should see: a note on the YouTube card asking you to check that **Vertical canvas** is Off in
 YouTube Studio, with **Open YouTube Studio**. Pointing it back at a 16:9 canvas removes the note.
 
+**7.6h YouTube thumbnail**
+1. With your YouTube account connected, open **Stream details** (or the Go live window) and, on
+   the YouTube card, click **Choose image…** and pick a JPEG or PNG. Then try **Use the canvas
+   now**.
+2. Go live on an unlisted broadcast and open it on YouTube.
+
+You should see: the picture on the card, then on the YouTube watch page as the thumbnail. On a
+channel without intermediate features, Clutch says the thumbnail wasn't set and why, and the
+stream still starts.
+
 **7.7 Sign in from the Go Live box**
 1. With no account connected, click **Go Live** and pick Twitch (then YouTube, then Kick).
 2. Click **Sign in with Twitch** and sign in in the browser.
@@ -816,6 +826,18 @@ You should see: one webcam gliding to its new place (not two fading), its shape 
 from rounded to round with the border following the edge, the card under the scenes saying
 **Items move**, and the overlay playing its animation while the rest of the scene fades; the same
 in the recording and the stream.
+
+**8.2f Fading the sound**
+1. Put a music source (a media file or Music) in Starting Soon and a different one in Be Right
+   Back; keep your mic and desktop audio as they are.
+2. In the transition settings, turn on **Fade the sound**. Switch Starting Soon → Live → Be Right
+   Back with a Fade, then with **Cut**, then with a stinger if you have one. Try **Own** with 2000 ms.
+3. Put the same music in two scenes and switch between them.
+4. Mute the Be Right Back music and switch to it.
+
+You should see: the old music fading out (heard for a moment after a Cut) and the new one fading
+in, on the stream and the recording; the same music in both scenes playing on without a dip;
+your mic never fading; the muted music staying silent and still muted afterwards.
 
 **8.2a Studio mode in the Live deck**
 1. While live, click **Studio mode** in the Live deck's header.
@@ -896,6 +918,15 @@ while you're live, the alert shows their name.
 You should see: messages with emotes on the canvas, the last few shown as soon as the source is
 added, the deleted message gone from it, and setting changes applied right away.
 
+**8.3f Channel numbers**
+1. With your accounts connected, open Automation → **Variables**.
+2. Put `{followers.twitch}` or `{subscribers.youtube}` and `{latest.follower}` in a text source.
+3. Go live and have someone follow or subscribe.
+
+You should see: channel rows (viewers, followers, subscribers, likes, latest, session) with the
+time each was updated; the text source showing the numbers; the follower name and session counts
+changing when the follow comes in. Trying to name your own variable `viewers.total` is refused.
+
 **8.4 Viewer count**
 Connect your Twitch/YouTube account (Settings → Stream). While live, click the viewer count in
 the top bar.
@@ -963,6 +994,14 @@ You should see: each press moving `game` to the next option and wrapping around;
 following with the right color and scene; the countdown macro switching scenes when it reaches
 zero. Macros you made before 0.15 still run as they did.
 
+**9.4 Stream event trigger**
+1. Make a macro with a **Stream event** trigger: **Follow** on any platform, with a step that sets
+   a text to `Thanks {event.name}`. Make another on **Bits** with **At least** 100.
+2. Go live and have someone follow, then cheer less and more than 100 bits.
+
+You should see: the first macro running on the follow with the follower's name, and the bits
+macro running only for 100 or more.
+
 ---
 
 ## 10. Virtual camera
@@ -1011,6 +1050,17 @@ You should see: **AI assistant connected** in the status bar, sensible answers, 
 right in Clutch, and going live refused until you allow it. Tell us which assistant you used and
 anything it got wrong.
 
+**12.2b More for AI assistants**
+1. While live, ask your assistant how many people are watching and what chat said lately.
+2. Ask it to list your recent recordings, and to reload all your page sources.
+3. Ask it to back up your settings as "test", then to restore "test" (tick **Allow going live and
+   stopping outputs** first).
+4. Ask it to turn on **Fade the sound** for the transition.
+
+You should see: viewer numbers and chat lines matching the Live deck; recordings with their
+markers; pages reloading; the backup in Settings → Updates, a "Before restoring test" backup
+after the restore, and the restore refused until you allow it.
+
 ---
 
 ## 13. Everyday use
@@ -1029,6 +1079,8 @@ These are the bugs that matter most, so please keep an eye out all the time:
   and move the window to another monitor. Nothing should be cut off, and dialogs taller than the
   window should scroll.
 - **Small windows and scaling**: shrink the window, try 125%/150% display scaling.
+- **Switching setups**: switch between two setups that show web pages (alerts, chat, a template
+  page), especially a setup and its **Duplicate**. The pages should show right away, not stay black.
 - **Keyboard only**: Tab through the app; can you reach everything? Buttons and switches should
   show a focus ring and act on Enter or Space.
 - **Settings page**: Settings opens as a page beside the sidebar. **Esc** or **Done** should take
