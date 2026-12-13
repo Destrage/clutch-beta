@@ -335,6 +335,17 @@ chat and name plate gliding to their new place, with the template's stinger cove
 with No camera, the plate, chat and text filling the camera's spot; Ctrl+Z removing the whole
 template at once. Tell us which style you tried and whether anything overlaps or is cut off.
 
+**2.7b Template details**
+1. Open the **Templates** tile. Read the labels and hints under **Channel name** and **Stream
+   topic**.
+2. Open **More details (optional)**. Fill in a game, an accent color like `#ff6a3d`, a logo with
+   **Browse…** and two rotating lines, then **Add scenes**.
+3. Open the **Variables** dock.
+
+You should see: each field says what it's for; More details is closed until you open it; the
+scenes show the game, color, logo and lines you typed, and the Variables dock lists the same
+values. A color the template can't read shows a message in the window instead of adding.
+
 **2.8 Stream variables**
 1. In a template setup, open the **Variables** dock. Change the channel name, topic, game and
    accent color, then click **Apply**. Press Ctrl+Z, then Ctrl+Shift+Z.
@@ -345,6 +356,18 @@ template at once. Tell us which style you tried and whether anything overlaps or
 You should see: every scene on every canvas changing at once on Apply, and back with one Ctrl+Z;
 the countdown counting on the page; empty values hidden and long ones fitting; the text source
 following the game; a bound setting showing the variable's value until you unbind it.
+
+**2.8b Variables page and names**
+1. Restart Clutch. Without opening the Variables dock, open **Automation** → **Variables**.
+2. Start a countdown there and watch it for a few seconds.
+3. Add a variable called `Game` when `game` already exists, then rename another variable to
+   `GAME`.
+4. With a window capture, make a variable from its **Window** setting (link button → **Make a
+   variable from this**) and open its list.
+
+You should see: your variables listed straight away and the countdown ticking; both names
+refused with "There's already a variable called “game”"; windows listed as "Title
+(program.exe)".
 
 ---
 
@@ -683,6 +706,15 @@ setup's details; a renamed setup keeps them.
 You should see: each set keeps its own title; the taken and empty names are refused; the renamed
 set and your choice are still there after the restart; Delete is greyed out when one set is left;
 while live, the title changes on the platforms without the stream reconnecting.
+
+**7.6c YouTube details in a setup that never streamed to YouTube**
+With YouTube and Kick or Twitch connected, and a second setup that has saved Kick or Twitch
+details but has never gone live on YouTube:
+1. Open **Stream details** in that setup.
+
+You should see: every field with its name above it; YouTube's title is the setup's own Kick or
+Twitch title with an empty description, not the title of your last YouTube stream; the platform
+name shown once per card; all platforms fit without a small scrolling box.
 
 **7.7 Sign in from the Go Live box**
 1. With no account connected, click **Go Live** and pick Twitch (then YouTube, then Kick).
