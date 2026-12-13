@@ -716,6 +716,40 @@ You should see: every field with its name above it; YouTube's title is the setup
 Twitch title with an empty description, not the title of your last YouTube stream; the platform
 name shown once per card; all platforms fit without a small scrolling box.
 
+**7.6d Long and refused YouTube titles**
+1. With YouTube connected, click **Go Live** and paste a title of two lines into the YouTube
+   card, then a title over 100 characters, then one with `<3` in it. Click **Go Live** in the
+   window after each one; close the window instead of going live once a title is accepted.
+
+You should see: a long title wraps onto more lines inside the box; the two lines become one line
+with a space; over 100 characters says "The YouTube title is … characters long; YouTube allows
+100"; `<` says "YouTube titles can't contain < or >". Text boxes and menus have clear outlines.
+
+**7.6e Wrong YouTube stream key in the Go Live window**
+1. With YouTube connected, open **Settings → Stream** and change the YouTube key to a made-up one.
+2. Click **Go Live** (unlisted is fine), then **Go Live** in the window.
+3. Click **Get stream key and try again**.
+
+You should see: "This stream key isn't one of your YouTube streams. Get stream key fetches the
+right one from your account", with the **Get stream key and try again** button; clicking it fills
+in your real key and goes live.
+
+**7.6f YouTube left out instead of going live on defaults**
+1. Turn **Ask before going live** off, set a made-up YouTube key as in 7.6e, and have Kick or
+   Twitch enabled too (unlisted or a test channel is fine).
+2. Click **Go Live**, then end the stream after a few seconds.
+
+You should see: Kick or Twitch goes live; YouTube doesn't, and a message says "YouTube left out:
+…" with what went wrong. Put your real key back afterwards.
+
+**7.6g Vertical stream to YouTube**
+1. Point your YouTube destination at a 9:16 canvas (**Settings → Stream → Canvas**), with no
+   vertical feed added.
+2. Open **Stream details**.
+
+You should see: a note on the YouTube card asking you to check that **Vertical canvas** is Off in
+YouTube Studio, with **Open YouTube Studio**. Pointing it back at a 16:9 canvas removes the note.
+
 **7.7 Sign in from the Go Live box**
 1. With no account connected, click **Go Live** and pick Twitch (then YouTube, then Kick).
 2. Click **Sign in with Twitch** and sign in in the browser.
