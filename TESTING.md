@@ -84,7 +84,19 @@ the screen.
 
 You should see: each step highlights the right part of the window with a card next to it that
 fits on screen, the step count matches what's shown, and the tour closes when recording starts.
-Was anything in it unclear, or missing?
+The tour starts with scenes and sources and leaves setups and canvases for later. Hover the top
+bar's buttons and read the hints in Settings → Stream and Recording. Was anything in it unclear,
+or missing?
+
+**1.3f Game setup keeps private things off stream** (Windows)
+1. Make a new setup with **Streaming games**, with no game running.
+2. Look at the preview, the knobs and **In this scene**.
+3. Start a game in fullscreen or borderless, with Discord or music playing.
+
+You should see: without a game, a pill on the preview says what's missing (the game capture
+"Waiting for a game…"), and the desktop never shows. Desktop audio's knob starts muted and the
+Screen layer starts hidden. With the game running, you hear the game on its own knob but not
+Discord or music.
 
 **1.3e Import from OBS** (if you use OBS Studio)
 1. Setup menu → **Import from OBS…**. Pick one of your scene collections, and your OBS profile
@@ -382,10 +394,18 @@ You should see (and hear): every sound exactly once in the recording, no echo or
 You should see: a warning that Desktop audio also carries Discord, saying what to change.
 
 **3.7 Removing a sound**
-1. Right-click the Desktop audio knob and choose **Remove** (or use the bin on its mixer row).
+1. Right-click the Desktop audio knob and choose **Remove** (or **Remove** in the **⋯** menu on its
+   mixer row).
 2. Press Ctrl+Z. Remove it again, then add it back with **+** (Add audio source) in the mixer.
 
 You should see: the knob goes away and comes back with undo, and Desktop audio can be added again.
+
+**3.8 Too loud**
+1. Turn your mic up and shout, or play something loud through a media source.
+2. Click the red dot on the knob, and the **CLIP** marker in the mixer.
+
+You should see: a red dot on the knob and a lit CLIP marker after a peak at 0 dB, with a "Too
+loud" hint; both stay until you click them.
 
 ---
 
@@ -664,6 +684,29 @@ You should see: each set keeps its own title; the taken and empty names are refu
 set and your choice are still there after the restart; Delete is greyed out when one set is left;
 while live, the title changes on the platforms without the stream reconnecting.
 
+**7.7 Sign in from the Go Live box**
+1. With no account connected, click **Go Live** and pick Twitch (then YouTube, then Kick).
+2. Click **Sign in with Twitch** and sign in in the browser.
+3. Open the Go Live box again.
+
+You should see: the sign-in opens over the Go Live box, the stream key fills in after you sign
+in, and the button then reads "Use my Twitch account (your name)".
+
+**7.8 Go live anyway?**
+1. Mute your mic, then click **Go Live** and go through the box.
+2. **Fix it**, unmute, and try again. Then unplug your webcam and click Go Live.
+
+You should see: "Go live anyway?" lists what's wrong (muted mic, no mic, a source that isn't
+working); Fix it goes back without going live; with nothing wrong, nothing is asked.
+
+**7.9 Wrong key or server**
+1. Go live on Twitch with a made-up stream key.
+2. Then with a server address that doesn't exist (**More options** → custom server).
+
+You should see: within a few seconds, a plain message instead of "Reconnecting" for minutes: "The
+server refused the stream. The stream key is probably wrong or expired…" for the key, "Couldn't
+find the server…" for the address.
+
 ---
 
 ## 8. While you're live
@@ -671,6 +714,21 @@ while live, the title changes on the platforms without the stream reconnecting.
 **8.1 Live deck**
 While live, use the Live deck: switch scenes (F1–F9), adjust sound with the knobs, open a
 source's sound settings from its name, and go **Back to the live controls**.
+
+**8.1b Safe controls while live**
+1. Watch the on-air badge while going live, and while your network drops for a few seconds.
+2. Click **End stream** once and wait; then click it twice. Do the same with Record's stop, and
+   with your stop hotkeys.
+3. Click the **MIC ON** pill. Scroll over a knob with and without **Ctrl**.
+4. With more than nine scenes, use **Shift+F1**. Click **Set game hotkeys…**.
+5. Unplug a webcam that's in the live scene, then click the warning on the deck.
+6. Make the window narrow.
+
+You should see: the badge reads CONNECTING, LIVE, then RECONNECTING with the attempt; one click
+never ends the stream or the recording; the pill mutes every mic; the wheel changes a volume only
+with Ctrl; Set game hotkeys opens Automation with a macro per scene; the warning names the webcam
+and opens Edit layout with it selected; in a narrow window the badge, mic pill and End stream stay
+whole.
 
 **8.2 Studio mode and transitions**
 1. Turn on studio mode: you get a Preview next to the Program.
@@ -905,7 +963,10 @@ These are the bugs that matter most, so please keep an eye out all the time:
   and move the window to another monitor. Nothing should be cut off, and dialogs taller than the
   window should scroll.
 - **Small windows and scaling**: shrink the window, try 125%/150% display scaling.
-- **Keyboard only**: Tab through the app; can you reach everything?
+- **Keyboard only**: Tab through the app; can you reach everything? Buttons and switches should
+  show a focus ring and act on Enter or Space.
+- **Settings page**: Settings opens as a page beside the sidebar. **Esc** or **Done** should take
+  you back where you were; while live, the strip at the top should take you back to the deck.
 - **Performance**: does your game run noticeably worse with Clutch open? Tell us your FPS with
   and without Clutch.
 - **Words**: any text that's unclear, wrong or misspelled.
