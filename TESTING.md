@@ -927,6 +927,36 @@ You should see: channel rows (viewers, followers, subscribers, likes, latest, se
 time each was updated; the text source showing the numbers; the follower name and session counts
 changing when the follow comes in. Trying to name your own variable `viewers.total` is refused.
 
+**8.3g YouTube's daily limit**
+1. With YouTube connected and Clutch not streaming, open Settings → Stream → your YouTube
+   destination. Look at the line under the account, leave Clutch open for 10 minutes, and look
+   again. Also open **Chat** in the sidebar and read the line about YouTube.
+2. Go live on YouTube (unlisted is fine). Have someone write in the chat, then stay quiet for a
+   minute, then write again.
+3. End the stream and look at the line in Settings → Stream again.
+4. Next to **Connect YouTube**, click **YouTube Terms of Service**, **Google Privacy Policy** and
+   **Clutch privacy policy**.
+
+You should see: the usage line doesn't grow while you aren't streaming; the YouTube chat says it
+appears when you go live on YouTube; while live, messages arrive within a few seconds in a busy
+chat and within about 40 seconds after a quiet minute, with none missing; after the stream the
+line shows the units used (roughly 1,000 to 1,500 for an hour with chat); each link opens its
+page in your browser.
+
+**8.3h Your own Google project (advanced)**
+1. Follow "Your own Google project" on the website's streaming page to make a project and a
+   Desktop-app client.
+2. In Settings → Stream → your YouTube destination, turn on **Use my own Google project** and
+   paste the client ID and secret.
+3. Click **Connect YouTube**; on Google's "hasn't verified this app" page click **Advanced** and
+   continue.
+4. Go live on YouTube and check chat and the viewer count. Then turn the option off.
+
+You should see: if YouTube was already connected, Clutch asks you to connect again once both
+fields are filled; sign-in works with your project's name on Google's page; chat and viewers work
+while live, and the calls show in your project's YouTube Data API page in Google Cloud; turning
+the option off asks you to connect YouTube again.
+
 **8.4 Viewer count**
 Connect your Twitch/YouTube account (Settings → Stream). While live, click the viewer count in
 the top bar.
