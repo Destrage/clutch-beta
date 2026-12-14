@@ -374,7 +374,8 @@ refused with "There's already a variable called “game”"; windows listed as "
 ## 3. Sound
 
 **3.1 Sound knobs** (each audio source has a round knob)
-1. **Drag up/down** or **scroll** on a knob: the volume changes and the dB value shows.
+1. **Drag up/down**, **drag left/right** or **scroll** on a knob: the volume changes and the dB
+   value shows (right raises it, left lowers it).
 2. **Single click**: nothing should happen.
 3. **Double-click**: mutes (crossed-out speaker, dimmed). Double-click again to unmute.
 4. **Ctrl+click**: volume back to 0 dB.
@@ -429,6 +430,33 @@ You should see: the knob goes away and comes back with undo, and Desktop audio c
 
 You should see: a red dot on the knob and a lit CLIP marker after a peak at 0 dB, with a "Too
 loud" hint; both stay until you click them.
+
+**3.9 Push to talk**
+1. Open your mic's sound settings. Under **Push to talk**, choose **Push to talk**, click
+   **Set key** and press a key (for example V).
+2. Record or stream, with a game in front: talk without the key, then hold it and talk, then let
+   go mid-sentence.
+3. Hold the **TALK** button under the mic's knob (and on the Live deck) instead of the key.
+4. Mute the mic and hold the key. Then try **Push to mute**, and a **Release delay** of 0 and of
+   1000 ms.
+5. Pick a key a macro hotkey already uses.
+
+You should see: silence without the key; your voice while it's held and for the delay after (no
+click or pop); TALK and the deck's microphone button light up (PUSH TO TALK becomes TALKING)
+while you're heard; a muted mic stays silent and still shows muted; push to mute does the
+opposite; a warning naming the macro that uses the key. On Linux the key works only while Clutch
+is in front.
+
+**3.10 Resetting levels**
+1. Change a source's volume, balance and sync offset, and a filter's settings.
+2. Click the small reset arrow next to one of them, then **Reset levels**, then the arrow in a
+   filter's header. Press Ctrl+Z after each.
+3. Hover a knob that isn't at 0 dB and click the arrow under its ring.
+4. Click the reset arrow at the top of the Audio mixer once, then again.
+
+You should see: each arrow only while its value isn't the default, and gone after the reset; Reset
+levels puts volume, balance and sync back (mute and filters stay); Ctrl+Z undoes each reset in one
+step; the mixer asks for a second click and then puts every volume back to 0 dB.
 
 ---
 
@@ -877,7 +905,7 @@ YouTube"; with auto-start on, "YouTube is starting your broadcast" then live.
 **8.3 Chat in one place**
 1. In Settings → Stream, connect Twitch, YouTube and Kick on their destinations (Twitch and
    YouTube again if you connected them before).
-2. Go live and open **Chat** (or look at the right of the Live deck).
+2. Go live and look at the chat on the right of the Live deck.
 3. Have a friend write in each platform's chat.
 4. Reply with **Send to: All platforms**, then to just one platform.
 5. Scroll up while messages arrive, then use **New messages**.
@@ -886,6 +914,14 @@ YouTube"; with auto-start on, "YouTube is starting your broadcast" then live.
 You should see: every platform's messages in one list with its badge; your replies appear on
 each platform as you; the list stays put while you read and jumps down on New messages; a
 platform that can't send says why.
+
+**8.3a Chat only while streaming**
+1. Look at the sidebar.
+2. End the stream and wait a few seconds.
+
+You should see: no Chat page in the sidebar (Studio, Clips, Montages, Automation, Settings);
+after the stream ends, Clutch stops reading chat (Task Manager shows the chat pages' browser
+processes going away).
 
 **8.3b Follows, subs and other events**
 1. Have a friend follow you (Twitch and Kick), or gift a sub, cheer, or send a Super Chat.
@@ -911,12 +947,14 @@ knob in the mixer; the same alerts in the other scene. With a friend following o
 while you're live, the alert shows their name.
 
 **8.3e Chat on stream**
-1. Add a **Chat overlay** source to your scene and go live (or have chat open).
-2. Have friends write on each platform; delete one message as a moderator.
+1. Add a **Chat overlay** source to your scene. Off air, press **Test** in its settings a few
+   times.
+2. Go live. Have friends write on each platform; delete one message as a moderator.
 3. Change the style, lines and fade time in its settings.
 
-You should see: messages with emotes on the canvas, the last few shown as soon as the source is
-added, the deleted message gone from it, and setting changes applied right away.
+You should see: off air, Test adds sample lines (Twitch with an emote, YouTube, Kick and a
+follow) in the chosen style; live, messages with emotes on the canvas, the last few shown as soon
+as the source is added, the deleted message gone from it, and setting changes applied right away.
 
 **8.3f Channel numbers**
 1. With your accounts connected, open Automation → **Variables**.
@@ -1056,6 +1094,15 @@ You should see: live numbers and 5-minute graphs, and plain-language alerts (ren
 encoder overload, network trouble, high CPU/GPU, low disk, audio dropouts) with advice that
 makes sense. Alerts should go away once things calm down. The **Video thread** table shows how
 long each step of a frame takes.
+
+**11.1 Dialogs on a short window**
+1. In Settings, set the zoom to 200% (or text size to Largest), and make the window short.
+2. Open the Go live window, Stats, Add a source, a Shader dialog with long code, and Share.
+3. Scroll with the wheel over the middle of each.
+
+You should see: the title stays at the top and the buttons (Go Live, Save, Done, Apply) stay at
+the bottom; only the part between them scrolls, and all of it can be reached, including the end
+of long shader code.
 
 ---
 
