@@ -447,6 +447,19 @@ while you're heard; a muted mic stays silent and still shows muted; push to mute
 opposite; a warning naming the macro that uses the key. On Linux the key works only while Clutch
 is in front.
 
+**3.9b Mouse button as the key**
+1. In your mic's **Push to talk**, click **Set key** and press your mouse's back (side) button.
+2. With a game in front, hold the button and talk; then try the forward button and the middle
+   button (click the wheel).
+3. In **Automation**, give a macro a hotkey: click **Set hotkey** and press Ctrl plus the forward
+   button. In a game, press the button alone, then Ctrl plus the button.
+4. Do the same for a reaction pad's **Hotkey**.
+
+You should see: the key shown as Mouse4 (back), Mouse5 (forward) or Mouse3 (middle); your voice
+only while the button is held, and the game still reacts to the click; the macro runs only with
+Ctrl held; the pad plays from its button. Typing in a text field never picks up a mouse button.
+On Linux mouse buttons work for push to talk only while Clutch is in front.
+
 **3.10 Resetting levels**
 1. Change a source's volume, balance and sync offset, and a filter's settings.
 2. Click the small reset arrow next to one of them, then **Reset levels**, then the arrow in a
