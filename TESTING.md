@@ -385,6 +385,19 @@ refused with "There's already a variable called “game”"; windows listed as "
 1. Click a source's **name** under its knob to open its settings. Close with the **×** or Esc.
 2. Try **Hear on my speakers**, balance, sync offset and the track buttons.
 
+**3.2b Dragging and typing levels**
+1. Select a sound source in the studio and open the **Sound** tab on the right. Drag **Volume**
+   slowly from one end of the bar to the other.
+   You should see: the value follows the mouse all the way from -∞ dB to +26 dB, and the panel
+   doesn't slide sideways.
+2. Click **Balance** without dragging.
+   You should see: an edit box showing **0** (not 0.50).
+3. Type **-30** and press Enter.
+   You should see: Balance reads **L 30**.
+4. Click Volume to type in it, then press the Balance slider.
+   You should see: the Volume box closes and keeps what you typed.
+5. Open a sound's settings from a knob on the Live deck and repeat step 1 there.
+
 **3.3 Voice effects**
 1. On your mic's settings, turn on "Hear on my speakers" (use headphones!).
 2. Try each **Voice** preset: Deeper, Higher, Robot, Radio, Cave, Echo, then Off.
