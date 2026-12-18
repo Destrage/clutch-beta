@@ -162,6 +162,22 @@ above 8000. On a slow connection, a yellow note suggests 720p or 30 fps. With Wi
 "Couldn't test your upload" message, and nothing else breaks. Tell us your measured speed, your
 real upload speed and the bitrates Clutch picked.
 
+**1.5e Several streams at once** (0.20.1; most useful with an older or smaller graphics card)
+1. Set up two platforms with different bitrates on one canvas, and a third on a second canvas.
+2. Don't run Optimize yet. Click **Go Live**, read any warning, then cancel.
+3. Close your game, stop recording and clip mode, then open Settings → **Performance** and click
+   **Optimize for this PC**. Read the line about your graphics card's encoder, then **Apply**.
+4. Go live for 10 minutes with a game running and watch the health alerts.
+5. If nothing was lowered, set every stream to the **Quality** preset and click **Go Live** again.
+
+You should see: no graphics card warning in step 2 if you updated from an older version (a new
+install tests the card on its first start). If your card has enough room, Optimize changes
+nothing because of it. If it doesn't, the line shows how busy the encoder is before and after, and
+the changes say what each stream becomes. When the streams are too much for the card, "Go live
+anyway?" names the largest ones and offers **Optimize**. After Apply, no "encoder is overloaded"
+message while you stream. Tell us your graphics card, the percentages and whether the stream stayed
+smooth.
+
 **1.6 Updates** (from 0.3.5 beta 4 on)
 1. Open Settings → **Updates** and click **Check now**.
 2. When a newer beta comes out, leave Clutch running for a while (it checks every 6 hours), or
