@@ -369,6 +369,26 @@ You should see: your variables listed straight away and the countdown ticking; b
 refused with "There's already a variable called “game”"; windows listed as "Title
 (program.exe)".
 
+**2.8c Variable suggestions**
+1. In a text source's **Text**, type `{vie`. Move with Up and Down, then pick `viewers.total` with
+   Enter. Press Ctrl+Z once.
+2. Type `{` again and press Escape, then type `{{`.
+3. Type `{viewrs.total}`.
+
+You should see: a list under the field with each name's group and current value, narrowing as you
+type; the pick written as `{viewers.total}` with the cursor after it; one Ctrl+Z taking back only the
+pick; Escape closing the list and `{{` not opening it; "No variable named {viewrs.total}" under the
+field.
+
+**2.8d Variables for this scene**
+1. Open the **Variables** dock in the studio and switch between scenes.
+2. On **This scene**, add a variable. Then change a value without clicking **Apply** and switch scenes.
+3. Switch to **All**, then open **Automation** → **Variables**.
+
+You should see: the list following the selected scene, or a line saying the scene doesn't use any
+variables; the new variable and the unapplied edit staying in the list; every variable under All
+and on the Automation page.
+
 ---
 
 ## 3. Sound
