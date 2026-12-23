@@ -641,6 +641,22 @@ You should see: the trim set around that moment, and a new clip of it in the Cli
 
 You should see: only the sounds you picked; the new clip keeps every track.
 
+**5.4e Clips you add yourself**
+1. In **Clips**, press **Open folder**. Close Clutch, then copy a video file (an .mkv or .mp4
+   from a recording) into one of the game folders there.
+2. Start Clutch and open **Clips**. Wait a few seconds.
+3. Hover over its thumbnail, play it, then make a montage from only that clip.
+
+You should see: its real length and a thumbnail, listed under that game; the hover preview and
+trim work; the montage is as long as the clip.
+
+**5.4f Player and volume**
+1. Play a clip, then click another clip while it plays.
+2. Play it and drag the volume slider down slowly to near the bottom.
+
+You should see: the second clip waits at 0:00 with the play button showing. The sound gets
+quieter all along the slider and is very quiet near the bottom.
+
 **5.5 Storage limit**
 Set a low storage limit (e.g. 1 GB) and keep clipping.
 
