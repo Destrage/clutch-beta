@@ -354,12 +354,13 @@ template at once. Tell us which style you tried and whether anything overlaps or
 **2.7b Template details**
 1. Open the **Templates** tile. Read the labels and hints under **Channel name** and **Stream
    topic**.
-2. Open **More details (optional)**. Fill in a game, an accent color like `#ff6a3d`, a logo with
+2. Open **More details (optional)**. Fill in a **Category** (a game, or something like Just
+   Chatting), an accent color like `#ff6a3d`, a logo with
    **Browse…** and two rotating lines, then **Add scenes**.
 3. Open the **Variables** dock.
 
 You should see: each field says what it's for; More details is closed until you open it; the
-scenes show the game, color, logo and lines you typed, and the Variables dock lists the same
+scenes show the category, color, logo and lines you typed, and the Variables dock lists the same
 values. A color the template can't read shows a message in the window instead of adding.
 
 **2.8 Stream variables**
@@ -731,6 +732,54 @@ You should see: cuts that land on the music's beats, and an exported video that 
 
 **6.2 Editing a montage**
 Trim segments, reorder them, relink a missing file, and export again.
+
+**6.3 Intro and outro**
+1. Make two short videos to use as an intro and an outro (a few seconds each, with sound).
+2. **New montage**, pick some clips, then on **Music and style** choose them under **Intro** and
+   **Outro**. Add music and an opening title, and create the montage.
+
+You should see: the intro first and the outro last on the timeline, with **Intro** and
+**Outro** badges; both play whole; the cuts between them still land on the beat; the title
+starts after the intro.
+
+3. Try to drag a clip past the outro, drag the intro somewhere else, and press **S** on the
+   intro.
+
+You should see: the clip lands just before the outro; the intro stays first; the intro doesn't
+split.
+
+4. Click an empty part of the timeline. In the **Montage** panel, remove the outro, then add
+   it back with **Add outro.mp4** (your file's name), then **Replace…** the intro. Undo each with
+   **Ctrl+Z**.
+5. Start another **New montage**.
+
+You should see: the intro and outro are already chosen, and the montage you edited in step 4
+didn't change them.
+
+**6.4 Framing a vertical short**
+1. Make a montage from 16:9 clips with **Format** 9:16 and **Framing** Frosted.
+
+You should see: each clip whole across the middle, with a blurred, darker copy of it above and
+below (no black bars), in the preview and in the exported file.
+
+2. Select a clip and set its **Framing** to **Zoom to fill**, move the **Show** slider; then
+   **Fit**; then **Custom**, drag the picture around the preview, scroll over it to resize, and
+   click **Center**.
+
+You should see: only that clip changes; Zoom to fill fills the frame with the part you picked;
+Fit has black bars; Custom follows the mouse in every direction, with the blurred copy behind.
+
+3. In the **Montage** panel change **Size** to 720p and the frame rate to 30 fps, and export
+   with **Same as the montage (720 × 1280 · 30 fps)**.
+
+You should see: a 720 × 1280, 30 fps file that looks like the preview.
+
+4. Open a montage made with an earlier Clutch.
+
+You should see: it looks as it did before (its clips zoomed to fill, showing the same part).
+
+5. Upload one of these shorts to YouTube Shorts or TikTok and check it plays and fills the
+   screen.
 
 ---
 
