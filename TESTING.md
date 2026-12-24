@@ -694,6 +694,36 @@ tags as hashtags.
 
 You should see: the short in the montage editor, with the same clips, intro, outro and framing.
 
+**5.4h A logo or layout on a short**
+1. Press **Make a short** on a clip, then **Edit template**. Set **Overlay** to **Corner logo** and
+   pick a picture for **Logo** (an animated GIF works too).
+
+You should see: your logo in the preview, popping in when you play from the start.
+
+2. Try **Logo reveal**, **Name bar** and **Frame**, and change the corner, size, color and
+   **Animation**. Switch between **Over the clip** and **Over the whole short** with an intro set.
+
+You should see: the preview follows each change. **None** keeps it still, and **Repeat** plays it
+again every few seconds.
+
+3. Press **Save** and play the file.
+
+You should see: the overlay looks and moves the same as in the preview.
+
+4. Press **Customize**, pick a folder, change some text in the copied `index.html`, then open
+   **Make a short** again.
+
+You should see: the short uses your copy, with your change.
+
+5. Rename that folder and press **Save**.
+
+You should see: a message that the page is missing, and **Export without overlay**, which makes the
+short without it.
+
+6. Start a recording and press **Save** on a short.
+
+You should see: the progress line says "slower while you're live", and the recording stays smooth.
+
 **5.5 Storage limit**
 Set a low storage limit (e.g. 1 GB) and keep clipping.
 
