@@ -657,6 +657,43 @@ trim work; the montage is as long as the clip.
 You should see: the second clip waits at 0:00 with the play button showing. The sound gets
 quieter all along the slider and is very quiet near the bottom.
 
+**5.4g Make a short**
+1. Select a clip, trim it a little, and press **Make a short**.
+
+You should see: a panel with a 9:16 preview, **Part of the clip** set to your trim range, and a
+title from the clip (its name, its best moment or its category, then #shorts).
+
+2. Press **Edit template**, set an **Intro** and **Outro**, change the shape to 16:9, then back to
+   9:16, and press **Done editing**.
+
+You should see: the preview and length update each time; the summary under the slider gives the
+new length.
+
+3. Type your own title, then pick another template (press **New** first to make one).
+
+You should see: your typed title stays; the description and tags follow the template.
+
+4. Press **Save**.
+
+You should see: a progress bar, then the file shown in your file manager, in the `Montages`
+folder. It plays with the intro and outro, in the shape you picked.
+
+5. With YouTube connected (Settings > Stream), set **On YouTube** to **Private** and press
+   **YouTube**.
+
+You should see: a progress bar, then "Uploaded to YouTube" with the link, **Open** and **Copy**.
+The video is in YouTube Studio as a Short, private. Without YouTube connected, the button offers
+**Connect YouTube** and opens the YouTube destination's settings.
+
+6. Press **TikTok** (or Instagram, or Facebook).
+
+You should see: the file shown, the site's upload page opens, and pasting gives the title and
+tags as hashtags.
+
+7. Press **Open in editor**.
+
+You should see: the short in the montage editor, with the same clips, intro, outro and framing.
+
 **5.5 Storage limit**
 Set a low storage limit (e.g. 1 GB) and keep clipping.
 
