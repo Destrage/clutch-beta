@@ -781,7 +781,8 @@ in; after updating, the pads of every setup are there, with same-named pages mer
 3. Build it, preview it, then export.
 
 You should see: cuts that land on the music's beats, and an exported video that plays everywhere
-(phone, Discord, YouTube).
+(phone, Discord, YouTube). When the export finishes, your file manager opens with the file
+selected, and a message says where it was saved.
 
 **6.2 Editing a montage**
 Trim segments, reorder them, relink a missing file, and export again.
