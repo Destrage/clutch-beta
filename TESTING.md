@@ -724,6 +724,33 @@ short without it.
 
 You should see: the progress line says "slower while you're live", and the recording stays smooth.
 
+**5.4i Fullscreen clips**
+1. Play a clip and press **F**. Try the button beside the volume and a double-click on the picture too.
+
+You should see: the clip fills the screen and keeps playing, and the controls and pointer hide after
+a moment. Listen as well: the sound should stay in step with the picture.
+
+2. Move the mouse, drag the seek bar, then press **Esc**.
+
+You should see: the controls come back, and Esc returns the window to the size and place it had.
+
+3. Select a clip with many audio tracks and make the window as small as it goes.
+
+You should see: every track under **Hear**, on several lines, and a seek bar you can still drag.
+
+**5.4j Deleting and renaming**
+1. Delete a clip you don't need, then trim another with **Replace**.
+
+You should see: messages that say the file, or the original, is in the Recycle Bin, and both are there.
+
+2. Restore the deleted clip's files from the Recycle Bin and open **Clips** again.
+
+You should see: the clip is back with its title and tags.
+
+3. Type a new title for one clip and click another without pressing Enter.
+
+You should see: the first clip has the new title and the second keeps its own. **Space** plays the second.
+
 **5.5 Storage limit**
 Set a low storage limit (e.g. 1 GB) and keep clipping.
 
