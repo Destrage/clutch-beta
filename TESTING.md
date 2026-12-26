@@ -751,6 +751,13 @@ You should see: the clip is back with its title and tags.
 
 You should see: the first clip has the new title and the second keeps its own. **Space** plays the second.
 
+**5.4k Trimming with the keyboard**
+1. Play a clip. Press **I** where it should start and **O** where it should end.
+2. Do the same in fullscreen (**F**), then leave with **Esc** and press **Save as new clip**.
+
+You should see: the trim controls right under the player, a line under the seek bar marking the part
+you keep, the player looping it, and a new clip with just that part.
+
 **5.5 Storage limit**
 Set a low storage limit (e.g. 1 GB) and keep clipping.
 
@@ -1055,6 +1062,17 @@ never ends the stream or the recording; the pill mutes every mic; the wheel chan
 with Ctrl; Set game hotkeys opens Automation with a macro per scene; the warning names the webcam
 and opens Edit layout with it selected; in a narrow window the badge, mic pill and End stream stay
 whole.
+
+**8.1c Sounds for problems**
+1. In Settings → Audio, under **While you're live**, press Play on each sound and set the volume.
+2. Go live to an unlisted stream or a test channel for at least 20 seconds, then turn your internet
+   off for a few seconds and on again.
+3. Turn on **Microphone left muted** and mute your mic for more than 30 seconds while live.
+4. End the stream.
+
+You should hear: one sound when the connection drops and one when it is back, one for the muted mic,
+and nothing when you end the stream. Watch the stream's recording: none of them should be in it,
+unless Settings → Audio said Desktop Audio would pick them up.
 
 **8.2 Studio mode and transitions**
 1. Turn on studio mode: you get a Preview next to the Program.
