@@ -351,6 +351,16 @@ chat and name plate gliding to their new place, with the template's stinger cove
 with No camera, the plate, chat and text filling the camera's spot; Ctrl+Z removing the whole
 template at once. Tell us which style you tried and whether anything overlaps or is cut off.
 
+**2.7a Ultrawide canvases**
+1. Click **Add canvas** and pick one of the **Ultrawide** sizes, such as 3440 × 1440.
+2. Add a template to it with the **Templates** tile. Switch between its four scenes, with your
+   camera and chat showing.
+3. **New setup…** → **Start from a stream template**, and pick **Ultrawide 21:9** as the canvas.
+
+You should see: scenes that fill the whole width, nothing stretched, your camera inside its frame
+and the chat at the right. The new setup has one 2560 × 1080 canvas. If you stream in ultrawide,
+tell us how it looked on the platform.
+
 **2.7b Template details**
 1. Open the **Templates** tile. Read the labels and hints under **Channel name** and **Stream
    topic**.
@@ -857,6 +867,16 @@ in; after updating, the pads of every setup are there, with same-named pages mer
 You should see: cuts that land on the music's beats, and an exported video that plays everywhere
 (phone, Discord, YouTube). When the export finishes, your file manager opens with the file
 selected, and a message says where it was saved.
+
+**6.1b Finding clips for a montage**
+1. **New montage**. Press Ctrl+F and search for a game or an event, then pick a clip.
+2. Search for something else. Click a clip, then Shift+click one further down.
+3. Turn on **Picked only**, then press **Clear picks**.
+4. On the Clips page, select a few clips and press **Make a montage**.
+
+You should see: earlier picks stay in when the search changes, and the header counts them with
+their total length. Shift+click picks everything in between. **Picked only** lists just your picks,
+and it is already on in step 4.
 
 **6.2 Editing a montage**
 Trim segments, reorder them, relink a missing file, and export again.
