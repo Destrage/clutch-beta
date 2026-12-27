@@ -758,6 +758,16 @@ You should see: the first clip has the new title and the second keeps its own. *
 You should see: the trim controls right under the player, a line under the seek bar marking the part
 you keep, the player looping it, and a new clip with just that part.
 
+**5.4l Search and sort**
+1. In **Clips**, press **Ctrl+F** and type a game's name and an event or tag, such as "valorant ace".
+2. Press **Clear filters**, then try each choice in **Sort**.
+3. Pick a different order in the **Recordings** tab, then restart Clutch and look at both tabs.
+4. Play a clip and search for something that doesn't match it.
+
+You should see: only the clips where every word matches, with a line such as "3 of 40 clips"; titles
+with numbers in counting order ("Clip 2" before "Clip 10"); each tab keeping its own order after the
+restart; the hidden clip stopping and its details closing.
+
 **5.5 Storage limit**
 Set a low storage limit (e.g. 1 GB) and keep clipping.
 
