@@ -127,11 +127,11 @@ You should see: a recommendation that makes sense for your PC, a change list tha
 real changes, and little to no FPS loss in Gaming or Balanced. If your game stutters while
 recording, a message should offer **Use a lighter profile**.
 
-**1.5c Low-end PC** (especially on older laptops and PCs without an NVIDIA or AMD card)
-1. Settings → **Performance** → choose **Low-end PC**. Read the suggestions under it, tick one,
+**1.5c Basic** (especially on older laptops and PCs without an NVIDIA or AMD card)
+1. Settings → **Performance** → choose **Basic**. Read the suggestions under it, tick one,
    then **Apply**.
 2. Play a game while recording, then while streaming. Note your game's FPS with Clutch closed,
-   with Gaming, and with Low-end PC.
+   with Gaming, and with Basic.
 3. Play the recording back.
 
 You should see: the recording at 720p and 30 fps (from a 60 fps canvas), a preview that updates
@@ -878,6 +878,14 @@ You should see: earlier picks stay in when the search changes, and the header co
 their total length. Shift+click picks everything in between. **Picked only** lists just your picks,
 and it is already on in step 4.
 
+**6.1c Adding clips to a montage you've made**
+1. Open a montage, select a clip in the middle and press **A** (or click **Add clips…**).
+2. Pick two clips and add them after the selected clip. Then press **Ctrl+Z**.
+3. Open it again and press **Back** without adding anything.
+
+You should see: clips already used are marked **In montage**; the new clips land where you chose,
+between the intro and the outro; one undo takes both out; **Back** changes nothing.
+
 **6.2 Editing a montage**
 Trim segments, reorder them, relink a missing file, and export again.
 
@@ -934,7 +942,7 @@ You should see: it looks as it did before (its clips zoomed to fill, showing the
 ## 7. Going live
 
 **7.1 Go live on one platform**
-1. Click **Go Live**, pick Twitch, YouTube, Kick or Facebook Live.
+1. Click **Go Live**, pick Twitch, YouTube, Kick, Facebook Live, Rumble or TikTok.
 2. Use **Where do I find it?** to get your stream key and paste it.
 3. Go live for a few minutes, then stop.
 
@@ -1069,6 +1077,32 @@ working); Fix it goes back without going live; with nothing wrong, nothing is as
 You should see: within a few seconds, a plain message instead of "Reconnecting" for minutes: "The
 server refused the stream. The stream key is probably wrong or expired…" for the key, "Couldn't
 find the server…" for the address.
+
+**7.10 Rumble**
+1. Settings → **Stream** → **Add destination**, choose **Rumble**. Use **Open Rumble's static key
+   page**, attach a live stream template there, and paste the static key.
+2. Click **Get the link**, and connect your Live Stream API link.
+3. Go live and write in your Rumble chat from another account or your phone. Then end the stream.
+
+You should see: the stream starts on Rumble by itself; chat and viewers in Clutch; the message box
+says **Reply on Rumble**; after ending, a note with **Open Rumble**, because Rumble keeps the stream
+open until you end it there.
+
+**7.11 Facebook Live**
+1. Add a **Facebook Live** destination and follow its steps to the persistent stream key.
+2. Go live, stop, and go live again with the same key.
+
+You should see: both streams on Facebook with the one key. The chat panel says Clutch can't read
+chat there. This hasn't been tried with a real account yet, so please tell us how it went.
+
+**7.12 TikTok** (only if TikTok gives your account a stream key)
+1. Add a **TikTok** destination and paste the server and key from TikTok's LIVE Producer.
+2. Click **Add a vertical canvas** and go live.
+3. Go live again later, with the old key and then with a new one.
+
+You should see: an upright picture without black bars; the Go live window showing the server and
+key each time; a refused old key explained, with **Paste new key**. This hasn't been tried with a
+real account yet: tell us whether your key changed between streams.
 
 ---
 
