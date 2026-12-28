@@ -416,6 +416,23 @@ You should see: the list following the selected scene, or a line saying the scen
 variables; the new variable and the unapplied edit staying in the list; every variable under All
 and on the Automation page.
 
+**2.9 Avatars: a character instead of your face**
+1. Add a **Video capture device** with your webcam. On the **Source** tab set **Avatar** to **Avatar only**.
+   You should see: a character on a see-through background, never your camera picture.
+2. Turn your head, blink, talk, smile, raise your eyebrows and look to the side.
+   You should see: the character does the same, and holds still when you do. Try it with little light too, and tell us what
+   shakes or doesn't follow.
+3. Choose **Mask on my face** and move around, then cover the camera with your hand and take it away.
+   You should see: the mask stays on your face. When the camera is covered, the character on a plain card. Your
+   face should **never** show, not even for a moment. If it does, please report it.
+4. Start recording and set **Avatar** to **Off**.
+   You should see: Clutch asks before it shows your face.
+5. Press **My characters…** → **Create**. Change the parts and colors, press **Surprise me**, name it and **Save**.
+   You should see: your camera uses it, and it's in the **Character** list of other cameras and after a restart.
+6. If you have a **VRM** avatar or a **GLB** model: **My characters…** → **Import a file…**.
+   You should see: the model in the preview, who made it and its license. Tell us if a model looks wrong.
+7. If you have an older or weaker PC: compare your game's FPS and **Stats** with the avatar on and off.
+
 ---
 
 ## 3. Sound
