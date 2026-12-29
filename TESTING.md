@@ -431,7 +431,9 @@ and on the Automation page.
    You should see: your camera uses it, and it's in the **Character** list of other cameras and after a restart.
 6. If you have a **VRM** avatar or a **GLB** model: **My characters…** → **Import a file…**.
    You should see: the model in the preview, who made it and its license. Tell us if a model looks wrong.
-7. If you have an older or weaker PC: compare your game's FPS and **Stats** with the avatar on and off.
+7. Try the anime characters (Twin tails, Headset boy, Cat girl, Dragon girl), and in **Create** a few hats on different heads.
+   You should see: the eyes close when you blink, and hats sit on the head without the hair or ears poking through.
+8. If you have an older or weaker PC: compare your game's FPS and **Stats** with the avatar on and off.
 
 ---
 
@@ -590,6 +592,28 @@ Clutch's processor and graphics use in Task Manager at or below what the last ve
 You should see: the mixed track first, then one track per sound named after it (the game, your
 mic, Discord); a sound that stayed silent the whole time has no track; no dropped frames and no
 gaps in the sound.
+
+**4.7 A source in its own file**
+1. Right-click your webcam or game capture in the studio and choose **Record this source**. Wait a
+   minute, then click the red dot next to it twice.
+2. Right-click it again and turn on **Record with every recording**. Click **Record**, hide the source
+   for a while, then stop.
+3. If you use an avatar: do step 1 with that camera.
+4. Do step 2 during a game, and while you stream if you can.
+
+You should see: step 1 makes one file with only that source. Step 2 makes two files that show the same
+moment at the same time, and the source's file keeps showing it while it's hidden. The game's file has the
+game's sound first and the full mix second. A camera with an avatar never shows your face. No stutter in the
+game and no lost frames in Stats.
+
+**4.8 Record only sources**
+1. In Settings → **Recording**, set **Record button** to **Only sources in their own files**.
+2. Turn **Record with every recording** on for one or two sources. Start and stop with the **Record**
+   button, then with your record hotkey.
+3. Turn it off for every source and click **Record**.
+
+You should see: one file for each of those sources and none of the canvas, with the timer running as
+usual. In step 3 nothing starts, and a message says how to turn a source on.
 
 ---
 
