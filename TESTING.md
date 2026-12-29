@@ -435,6 +435,19 @@ and on the Automation page.
    You should see: the eyes close when you blink, and hats sit on the head without the hair or ears poking through.
 8. If you have an older or weaker PC: compare your game's FPS and **Stats** with the avatar on and off.
 
+**2.10 Turn a camera off**
+1. Right-click your webcam in the studio and choose **Turn camera off**.
+   You should see: the picture goes, the source says "Camera is off", and the webcam's light goes out. Another app can
+   use the camera. (If the light stays on, check that the webcam's microphone isn't in use.)
+2. Restart Clutch and select the camera.
+   You should see: it's still off, and the light stays out.
+3. Choose **Turn camera on**, then turn it off and on again quickly.
+   You should see: the picture comes back each time, with the same avatar, crop and filters.
+4. Add the same webcam to another scene as a new source and turn one of the two off.
+   You should see: both are off.
+5. While recording, turn the camera off and press **Ctrl+Z**.
+   You should see: Clutch asks before it turns the camera on. The recording doesn't stutter.
+
 ---
 
 ## 3. Sound
