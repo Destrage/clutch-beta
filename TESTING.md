@@ -628,6 +628,14 @@ game and no lost frames in Stats.
 You should see: one file for each of those sources and none of the canvas, with the timer running as
 usual. In step 3 nothing starts, and a message says how to turn a source on.
 
+**4.9 A source without the full mix**
+1. In Settings → **Recording**, under **Sources in their own files**, turn **Include the full mix** off.
+2. Record your game capture and your webcam with **Record this source**.
+3. Turn the switch on again and record the game once more.
+
+You should see: in step 2 the game's file has one sound track, with only the game. The webcam's file still has
+the full mix. In step 3 the game's file has both tracks again.
+
 ---
 
 ## 5. Clips
